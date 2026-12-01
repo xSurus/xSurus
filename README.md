@@ -1,6 +1,6 @@
 ### Alexander Schlieper
 
-MSc Computer Science (Machine Learning track) at **ETH Zurich** (graduating May 2027), based in Zurich (Swiss/EU work authorized). Previously **Google** (SRE Intern, 2026: YouTube Shopping C++ serving telemetry and a 20% project pre-training FoX-inspired forget-gated decoder-only LMs in JAX/NanoDO on 16 A100s), **tabular** (Data Science Intern, Azure ML CI/CD), and **BCG X** (Visiting AI Engineer, AWS + regulated biopharma LLMs).
+MSc Computer Science (Machine Learning track) at **ETH Zurich** (graduating May 2027), based in Zurich (Swiss/EU work authorized). Previously **Google** (SRE Intern, 2026: YouTube Shopping C++ serving telemetry and a 20% project pre-training FoX-inspired forget-gated decoder-only LMs in JAX/NanoDO on 16 A100s), **Tabula (YC S24)** (Data Science Intern, Azure ML CI/CD), and **BCG X** (Visiting AI Engineer, AWS + regulated biopharma LLMs).
 
 **Current Research & Open Source**
 - **MSc Thesis (ETH Zurich):** Reinforcement learning for Unitree G1 humanoid motion tracking with learned world models, studying sim-to-real robustness to external pushes, actuator latency, and mass shifts (`mjlab` / MuJoCo Warp).
